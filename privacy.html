@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Mystuvo.xyz | Premium Interactive Entertainment</title>
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <meta name="description" content="Privacy Policy for Mystuvo.xyz - How we collect, use, and protect your data on our platform.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --deep-purple: #1A0933;          /* Deep Purple */
+            --violet: #6E34BF;               /* Violet */
+            --electric-purple: #9035F2;      /* Electric Purple */
+            --magenta: #D435FF;              /* Magenta */
+            --soft-lavender: #E5D6FF;        /* Soft Lavender */
+            --light-silver: #F5F2FF;         /* Light Silver */
+            --dark-space: #0F0824;           /* Dark Space */
+            --gradient-primary: linear-gradient(135deg, var(--violet) 0%, var(--electric-purple) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--magenta) 0%, var(--electric-purple) 100%);
+            --gradient-dark: linear-gradient(135deg, #0A0520 0%, #1A0933 100%);
+            --shadow-purple: 0 6px 24px rgba(110, 52, 191, 0.3);
+            --shadow-magenta: 0 6px 24px rgba(212, 53, 255, 0.3);
+            --shadow-dark: 0 12px 36px rgba(0, 0, 0, 0.6);
+            --border-radius: 16px;
+            --border-radius-lg: 24px;
+         }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--soft-lavender);
+            background-color: var(--dark-space);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Age Disclaimer */
+        .age-notice {
+            background: var(--gradient-secondary);
+            color: var(--light-silver);
+            text-align: center;
+            padding: 10px 0;
+            font-weight: 600;
+            font-size: 14px;
+            position: relative;
+            z-index: 1001;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 30px;
+            left: 0;
+            width: 100%;
+            padding: 15px 0;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            background: rgba(26, 9, 51, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        header.scrolled {
+            top: 0;
+            background-color: rgba(26, 9, 51, 0.95);
+            padding: 15px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--violet);
+            text-decoration: none;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+
+        .logo-img {
+            width: 46px;
+            height: 46px;
+            margin-right: 14px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-img::before {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            background: var(--violet);
+            border-radius: 50%;
+            top: 6px;
+            left: 6px;
+            opacity: 0.8;
+        }
+
+        .logo-img::after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: var(--electric-purple);
+            border-radius: 50%;
+            bottom: 6px;
+            right: 6px;
+            opacity: 0.8;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 36px;
+        }
+
+        .nav-link {
+            color: var(--soft-lavender);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+        }
+
+        .nav-link:hover {
+            color: var(--violet);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-primary);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--soft-lavender);
+            font-size: 1.6rem;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 150px 0 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 5px;
+            background: var(--gradient-primary);
+            border-radius: 3px;
+        }
+
+        /* Disclaimer content styling */
+        .disclaimer-container {
+            background-color: var(--deep-purple);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-dark);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(110, 52, 191, 0.1);
+        }
+
+        .disclaimer-container:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+
+        .disclaimer-section {
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(110, 52, 191, 0.2);
+        }
+
+        .disclaimer-section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .disclaimer-section h3 {
+            color: var(--violet);
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .disclaimer-section h3 i {
+            margin-right: 12px;
+            font-size: 1.3rem;
+        }
+
+        .disclaimer-section p, .disclaimer-section ul {
+            margin-bottom: 1rem;
+        }
+
+        .disclaimer-section ul {
+            padding-left: 1.5rem;
+        }
+
+        .disclaimer-section li {
+            margin-bottom: 0.8rem;
+            position: relative;
+        }
+
+        .disclaimer-section li:before {
+            content: '•';
+            color: var(--violet);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .highlight-box {
+            background: rgba(110, 52, 191, 0.1);
+            border-left: 4px solid var(--violet);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-4 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mt-3 {
+            margin-top: 1rem;
+        }
+
+        .small {
+            font-size: 0.875rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--deep-purple);
+            color: var(--soft-lavender);
+            padding: 70px 0 36px;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.04"><defs><pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="10" y2="10" stroke="%236E34BF" stroke-width="0.5" /></pattern></defs><rect width="100" height="100" fill="url(%23lines)" /></svg>') repeat;
+            z-index: 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            color: var(--violet);
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--soft-lavender);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--violet);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--soft-lavender);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-primary);
+            color: var(--dark-space);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+            color: var(--soft-lavender);
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--soft-lavender);
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .responsible-entertainment {
+            margin-top: 2rem;
+        }
+
+        .responsible-entertainment h5 {
+            margin-bottom: 1rem;
+            color: var(--light-silver);
+            text-align: center;
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .responsible-logos img {
+            max-height: 30px;
+            border-radius: 5px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .age-notice {
+                font-size: 0.7rem;
+                padding: 8px 0;
+            }
+            
+            header {
+                top: 30px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .disclaimer-container {
+                padding: 1.5rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--deep-purple);
+                width: 100%;
+                height: 100vh;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+                padding: 100px 0 30px;
+                gap: 0;
+                z-index: 1000;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+        }
+    </style>
+</head>
+<body ondragstart="return false;" ondrop="return false;">
+    <!-- Age Disclaimer -->
+    <div class="age-notice">
+        <div class="container">
+            <p>MYSTUVO.XYZ IS A SOCIAL ENTERTAINMENT PLATFORM - YOU MUST BE 18+ TO ACCESS OUR CONTENT</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-cube"></i>
+                </div>
+                MYSTUVO.XYZ
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Play Now</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link active">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Privacy Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Privacy Policy</h2>
+            
+            <div class="disclaimer-container">
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-user-secret"></i> Information We Collect</h3>
+                    <p>At Mystuvo.xyz, we value your privacy. We may collect the following types of information:</p>
+                    <ul>
+                        <li>Account information, such as email address and username</li>
+                        <li>Usage data, including games played and features accessed</li>
+                        <li>Device information, such as IP address and browser type</li>
+                        <li>Cookies and similar tracking technologies for site functionality</li>
+                    </ul>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-shield-alt"></i> How We Use Your Data</h3>
+                    <ul>
+                        <li>To provide and maintain our services</li>
+                        <li>To improve the user experience and platform performance</li>
+                        <li>To send important updates, notifications, and promotional offers</li>
+                        <li>To monitor and prevent fraud, abuse, or unauthorized access</li>
+                    </ul>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-users-cog"></i> Data Sharing & Third Parties</h3>
+                    <p>We do not sell your personal data. However, we may share information in the following circumstances:</p>
+                    <ul>
+                        <li>With service providers that support platform functionality</li>
+                        <li>To comply with legal obligations or respond to lawful requests</li>
+                        <li>During business transfers, mergers, or acquisitions</li>
+                        <li>With your consent for specific purposes</li>
+                    </ul>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-lock"></i> Data Security</h3>
+                    <p>We implement reasonable security measures to protect your data. However, no method of transmission over the internet is completely secure. You acknowledge that we cannot guarantee absolute security.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-cookie-bite"></i> Cookies & Tracking</h3>
+                    <p>Mystuvo.xyz uses cookies and similar technologies to enhance user experience. You can manage cookie preferences through your browser settings.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-sync-alt"></i> Changes To This Policy</h3>
+                    <p>We may update this Privacy Policy from time to time. Changes will be posted on this page, and your continued use of Mystuvo.xyz indicates acceptance of the updated terms.</p>
+                </div>
+
+                <div class="disclaimer-section">
+                    <h3><i class="fas fa-envelope"></i> Contact Us</h3>
+                    <p>If you have questions or concerns about this Privacy Policy, please contact us at:</p>
+                    <p>Email: <a href="mailto:support@mystuvo.xyz" style="color: var(--violet);">support@mystuvo.xyz</a></p>
+                    <p>Last updated: September 10, 2025</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <p class="small">
+                    By using Mystuvo.xyz, you acknowledge that you have read, understood, and agree to this Privacy Policy.
+                </p>
+            </div>
+        </div>
+
+        <div class="responsible-entertainment">
+            <h5>Committed to Responsible Entertainment</h5>
+            <div class="responsible-logos">
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>Play Responsibly</text></svg>" alt="Play Responsibly">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>18+ Only</text></svg>" alt="18+ only">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40'><rect width='100' height='40' fill='%231A0933' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%236E34BF'>Take Breaks</text></svg>" alt="Take Breaks">
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Mystuvo.xyz</h3>
+                    <p>Discover a sophisticated space for premium interactive entertainment, creativity, and meaningful global connections.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Start Playing</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#experiences">Our Experiences</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal & Policies</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Entertainment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li>Email: <a href="mailto:support@mystuvo.xyz">support@mystuvo.xyz</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="legal-notice">
+                <p><strong>Important:</strong> Mystuvo.xyz is for recreational use only and intended for users aged 18+. No monetary transactions or gambling features are included.</p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mystuvo.xyz. Premium Social Entertainment Experiences. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        menuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        // Header scroll effect
+        const header = document.querySelector('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
